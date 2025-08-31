@@ -1,0 +1,38 @@
+/* Slate Editor Styles */
+.slate-editor {
+  min-height: 300px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+}
+
+.slate-toolbar {
+  background-color: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 8px;
+  border-top-left-radius: 0.375rem;
+  border-top-right-radius: 0.375rem;
+}
+
+.slate-toolbar button {
+  margin-right: 4px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #e5e7eb;
+  background: white;
+}
+
+.slate-toolbar button:hover {
+  background-color: #f3f4f6;
+}
+
+.slate-toolbar button.active {
+  background-color: #dbeafe;
+}
+
+/* Placeholder styling */
+[data-slate-editor] > [data-slate-placeholder] {
+  color: #9ca3af;
+  position: absolute;
+  pointer-events: none;
+}
